@@ -49,3 +49,5 @@ This is a simple and clean **Todo Task Manager App** built using Flutter. The ap
 ```bash
 git clone https://github.com/your-username/flutter_todo_app.git
 cd flutter_todo_app
+
+This project is a part of a hackathon run by https://www.katomaran.com
