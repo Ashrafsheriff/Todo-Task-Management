@@ -2,7 +2,7 @@
 
 This is a simple and clean **Todo Task Manager App** built using Flutter. The app allows users to add, edit, delete, and mark tasks as completed. It follows a modern UI inspired by the provided Figma design and supports essential task management features.
 
-## ✨ Features
+##  Features
 
 - Google Sign-In Authentication
 - Add new tasks with title and description
@@ -14,7 +14,7 @@ This is a simple and clean **Todo Task Manager App** built using Flutter. The ap
 - Offline functionality (local storage)
 - Responsive design for Android and iOS
 
-## 🔧 Tech Stack
+##  Tech Stack
 
 - **Flutter** (Cross-platform framework)
 - **Dart** (Programming language)
@@ -22,7 +22,7 @@ This is a simple and clean **Todo Task Manager App** built using Flutter. The ap
 - **Provider** or **GetX** for state management (based on the version)
 - **Hive** or **SharedPreferences** for local storage
 
-## 📱 Screens
+##  Screens
 
 - Splash Screen
 - Welcome Screen
@@ -34,7 +34,7 @@ This is a simple and clean **Todo Task Manager App** built using Flutter. The ap
 - No Data State
 - Settings (optional)
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
